@@ -53,20 +53,6 @@ Kurumsal sistem ve bakım süreçlerinde edindiğim deneyimi, modern web/mobil u
 
 ---
 
-### 🚀 Öne Çıkan Projeler
-
-| Proje | Teknolojiler | Açıklama |
-| :--- | :--- | :--- |
-| **Mutfak Asistanım** | `Next.js` `TypeScript` `Capacitor` `Gemini API` | Fiş tarama, sesli giriş, son kullanma tarihi takibi ve yapay zeka destekli tarif önerileri sunan mobil odaklı uygulama. |
-| **AiStudyCoach** | `ASP.NET Core Web API` `Next.js` `Supabase` | N-Tier mimariyle geliştirilmiş full-stack çalışma takip ve analiz uygulaması. |
-| **bulusalim-app** | `Next.js` `TypeScript` `Tailwind CSS` | Davet kodu tabanlı, çok kullanıcılı takvim ve buluşma planlama platformu. |
-| **Chainers YOLO Bot** | `Python` `YOLOv8` `ONNX` | Gerçek zamanlı nesne algılama ve otomatik etiketleme mantığına sahip bilgisayarlı görü otomasyonu. |
-| **TikTok Live Interactive Games** | `Node.js` `HTML5` `WebSocket` | Canlı yayın hediyeleri ve sohbetiyle etkileşimli çalışan web tabanlı mini oyunlar. |
-
-*(İlgili proje depolarını yayınladığında tablodaki proje adlarına doğrudan repo linklerini ekleyebilirsin.)*
-
----
-
 ### 📊 GitHub İstatistikleri
 
 <div align="center">
